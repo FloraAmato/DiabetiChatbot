@@ -441,7 +441,6 @@ textarea {
 .autori {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   align-items: baseline;
   gap: 6px 22px;
   margin-top: clamp(36px, 5vw, 56px);

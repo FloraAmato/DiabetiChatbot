@@ -10,7 +10,7 @@ Ogni sezione offre tre strumenti: l'**assistente** (chat), i **calcolatori** e l
 ![Pagina iniziale](docs/home.png)
 ![Assistente per operatori sanitari](docs/chat.png)
 
-A cura di Dott. Maria Masulli, Dott. Ludgarda Bozzetto, Dott. Flora Amato.
+Realizzato da Dott. Maria Masulli, Dott. Ludgarda Bozzetto, Dott. Flora Amato.
 
 ## Avvio
 

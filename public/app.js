@@ -127,7 +127,6 @@ function vistaHome() {
       "section",
       { class: "eroe" },
       h("p", { class: "sovratitolo" }, icona("scintilla", 16), "Assistente basato su intelligenza artificiale"),
-      h("h1", {}, "Il diabete, con le ", h("em", {}, "risposte giuste"), " per ciascuno."),
       h(
         "p",
         { class: "sottotitolo" },

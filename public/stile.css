@@ -438,6 +438,28 @@ textarea {
   font-size: 0.92rem;
 }
 
+.autori {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 6px 22px;
+  margin-top: clamp(36px, 5vw, 56px);
+  padding-top: 22px;
+  border-top: 1px solid var(--bordo);
+  font-size: 0.95rem;
+}
+.autori span {
+  color: var(--testo-2);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.autori strong {
+  font-weight: 600;
+}
+
 /* ---------- Sezione ---------- */
 
 .sezione {

@@ -93,6 +93,8 @@ const PROFILI = {
   },
 };
 
+const AUTORI = ["Dott. Maria Masulli", "Dott. Ludgarda Bozzetto", "Dott. Flora Amato"];
+
 // ---------- Stato ----------
 
 const stato = {};
@@ -147,6 +149,7 @@ function vistaHome() {
       h("div", {}, icona("calcolo", 22), h("h3", {}, "Calcoli trasparenti"), h("p", {}, "Ogni risultato riporta formula, riferimento bibliografico e limiti d'uso.")),
       h("div", {}, icona("scudo", 22), h("h3", {}, "Uso responsabile"), h("p", {}, "Un supporto informativo: non è un dispositivo medico e non sostituisce i professionisti.")),
     ),
+    h("footer", { class: "autori" }, h("span", {}, "A cura di"), AUTORI.map((nome) => h("strong", {}, nome))),
   );
 }
 
